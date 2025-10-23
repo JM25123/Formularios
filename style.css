@@ -1,1 +1,114 @@
-/* Add styles here */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:"Open Sans", sans-serif;
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+#page {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+body {
+    font-size: 1.6rem;
+    background: gray;
+    color: #f3f3f3;
+}
+
+header {
+    padding-block: 2rem;
+    text-align: center;
+    
+}
+
+fieldset {
+    padding:1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    
+    input {
+        display: block;
+        margin-top: .6;
+        padding:.5rem;
+        border-radius:1rem;
+        border:none;
+        color: #2c00ca
+    }
+}
+
+input:focus {
+    outline: 2px solid #ffb95f;
+}
+
+input::placeholder{
+    color: #744303;
+}
+
+div {
+    margin-bottom: 1rem;
+}
+
+input[type=file] {
+    color: #fff;
+}
+input[type=checkbox],
+input[type=radio] {
+    display:inline-block;
+    outline: none;
+}
+
+form fieldset:nth-of-type(2) > div{
+    margin-bottom: 2rem;
+
+    h2{
+        margin-bottom: 1rem;
+    }
+
+    textarea:focus {
+        outline: 2px solid #ffb95f;
+    }
+
+textarea {
+        display: block;
+        margin-top: 1rem;
+        border-radius: 1rem;
+        border: none;
+        padding: 1rem;
+        resize: none;
+}
+
+select{
+    padding: .8rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+}
+}
+
+button {
+    margin-bottom: 2rem;
+    padding: .6rem 1rem;
+    background: #000000;
+    border: none;
+    border-radius: 1rem;
+    color: #FFF;
+    font-weight: 700;
+    font-size: 1.6rem;
+}
+
+button:hover {
+    background-color: gray;
+    transform: ease-in-out .4s;
+    cursor: pointer;
+}
+
+@media(max-width: 768px) {
+    #page {
+        padding-inline: 2rem;
+    }
+}
